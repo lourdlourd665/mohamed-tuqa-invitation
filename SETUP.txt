@@ -1,0 +1,53 @@
+MOHAMED & TUQA — ENGAGEMENT INVITATION WEBSITE (VERSION 2)
+===========================================================
+
+CONFIRMED EVENT
+Friday, 22 January 2027 — 6:00 PM Cairo time (UTC+2).
+
+WHAT'S INCLUDED
+- Envelope-opening first screen. Tap "Open your invitation": the flap opens and the
+  invitation card slides out, then the page reveals the details as you scroll.
+- The user's light beige invitation artwork.
+- Live countdown (days, hours, minutes, seconds).
+- Exact Google Maps share link supplied by the user.
+- Play button for Ed Sheeran's "Perfect".
+- Guest Book form plus optional Google Sheets backend setup.
+
+HOW TO OPEN THE FILES ON ANDROID
+1. Download the ZIP file.
+2. Open your phone's Files app > Downloads.
+3. Tap the ZIP and choose Extract.
+4. Open the extracted folder. Keep index.html and the assets folder together.
+5. For a quick local preview, tap index.html and choose Chrome if offered.
+   Some browsers restrict local-file scripts/audio; the hosted site is the real test.
+
+PUBLISH FOR FREE WITH GITHUB PAGES
+1. Sign in/create a GitHub account.
+2. Create a PUBLIC repository named mohamed-tuqa-invitation.
+3. Upload index.html and the whole assets folder. Do not upload only index.html.
+4. Repository Settings > Pages > Build and deployment:
+   Source = Deploy from a branch; Branch = main; Folder = /(root); Save.
+5. Wait for GitHub Pages to publish. It will show a public link ending github.io.
+6. Open the link on your phone and share it with guests.
+GitHub Pages is free for public repositories under its applicable plan/terms; no trial timer.
+Third-party services can change their terms, so permanent free hosting cannot be guaranteed.
+
+MUSIC
+The button embeds YouTube's player for Ed Sheeran — Perfect (video ID 2Vv-BfVoq4g).
+A tap is required because mobile browsers block unsolicited autoplay. Playback relies on
+YouTube availability, regional access and its terms. This site does not host the song file.
+
+ENABLE GUEST BOOK SAVING (OPTIONAL; FREE GOOGLE SHEETS)
+1. Create a blank Google Sheet.
+2. Copy its ID from the URL between /d/ and /edit.
+3. In that Sheet, Extensions > Apps Script.
+4. Paste the contents of google-apps-script.gs.
+5. Replace YOUR_SPREADSHEET_ID with your Sheet ID and Save.
+6. Deploy > New deployment > Web app.
+7. Execute as: Me. Who has access: Anyone. Deploy and authorize.
+8. Copy the Web app URL ending /exec.
+9. Open index.html and replace PASTE_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE
+   with that URL. Save and upload the updated index.html to GitHub.
+10. Test a sample name and wish; confirm it appears in your Sheet.
+
+Privacy note: Anyone with the public invitation can submit a wish. Do not collect sensitive data.
